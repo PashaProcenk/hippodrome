@@ -95,7 +95,7 @@ class HorseTest {
 
     @ParameterizedTest
     @ValueSource(doubles = {0.2, 0.3, 0,4, 0.8, 0.9, 40, 155, 5})
-    public void move_Calculates(double fakeRandomValue){
+    public void move_UsedFormulaIsCorrect(double fakeRandomValue){
         String name = "testName";
         double min = 0.2;
         double max = 0.9;
@@ -115,7 +115,4 @@ class HorseTest {
         }
     }
 
-    @Test
-    void getRandomDouble() {
-    }
 }
