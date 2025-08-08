@@ -13,10 +13,10 @@ public class Horse {
 
     public Horse(String name, double speed, double distance) {
         if (isNull(name)) {
-            logger.info("Name is Null");
+            logger.info("Name is Null.");
             throw new IllegalArgumentException("Name cannot be null.");
         } else if (name.isBlank()) {
-            logger.info("Name is Blank");
+            logger.info("Name is Blank.");
             throw new IllegalArgumentException("Name cannot be blank.");
         }
         if (speed < 0) {
